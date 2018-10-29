@@ -2,4 +2,4 @@ Feeds updating could create cookies from called sites that decide to associate a
 These cookies, because created via a Webextension, cannot be removed by an extension such as ForgetMeNot which doesn't even see them.
 There is a work-around which is to set the [extension's UUID](https://github.com/dauphine-dev/drop-feeds/wiki/Get-Drop-Feeds-extension's-UUID) ( moz-extension://.... ) as blocked in Firefox's Options / Privacy & Security / Cookies and Site Data / Exceptions.
 
-_Note: this page is an extract from issue [[Feature request] Option to open RSS links in a new tab](https://github.com/dauphine-dev/drop-feeds/issues/63). Thank you to @StanGets for this tip._
+_Note: this page is an extract from issue [[Feature request] Option to open embedded links in a new tab](https://github.com/dauphine-dev/drop-feeds/issues/63). Thank you to @StanGets for this tip._
