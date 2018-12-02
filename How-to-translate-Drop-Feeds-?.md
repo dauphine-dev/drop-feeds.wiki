@@ -1,5 +1,3 @@
-# How to translate Drop Feeds ?
-
 ## The initial translation
 ### Welcome new translator :-)
 1. Clone (preferred method) or download Drop Feeds master branch.
