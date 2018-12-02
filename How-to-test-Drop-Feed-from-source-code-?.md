@@ -1,4 +1,3 @@
-# How to test Drop Feed from source code ?
 1. Clone or download Drop Feeds source code
 2. Go on [about:debugging](about:debugging) page
 
