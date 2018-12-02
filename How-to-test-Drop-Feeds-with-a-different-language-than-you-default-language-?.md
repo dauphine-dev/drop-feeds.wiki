@@ -1,4 +1,3 @@
-# How to test Drop Feeds with a different language than you default language ?
 1. Download and install the targeted language pack from  [addons.mozilla.org](https://addons.mozilla.org/en-US/firefox/language-tools/)
 2. Go on `about:config` page
 3. Set `intl.regional_prefs.use_os_locales` to `false`
