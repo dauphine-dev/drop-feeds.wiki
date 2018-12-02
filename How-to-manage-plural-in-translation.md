@@ -1,5 +1,3 @@
-# How to manage plural in translation (specifically about date time)
-
 - In English we have that
 
 ```json
