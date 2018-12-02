@@ -1,5 +1,5 @@
 ## How to translate Drop Feeds ?
-Visit [How to translate Drop Feeds ?](https://github.com/dauphine-dev/drop-feeds/wiki/How-to-manage-plural-in-translation)
+Visit [How to translate Drop Feeds ?](https://github.com/dauphine-dev/drop-feeds/wiki/How-to-translate-Drop-Feeds-%3F)
 ## How to test Drop Feed with a translation in progress ? 
 Visit [How to test Drop Feed from source code](https://github.com/dauphine-dev/drop-feeds/wiki/How-to-test-Drop-Feed-from-source-code-%3F)
 
