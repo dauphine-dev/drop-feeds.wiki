@@ -69,7 +69,7 @@ you will get for example "1 mese(i)", "5 mese(i)".
 ***
  - I can see many times the word to translate, should I translate all occurrences ?
 
--> No I have to translate the #### part (see the example below). 
+-> No I have to translate only the #### part (see the example below). 
 
 In the example below, the part #### will become the word for year in the target language, other stuffs have to keep untouched.
 
