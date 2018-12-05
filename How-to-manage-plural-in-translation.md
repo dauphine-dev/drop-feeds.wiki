@@ -65,3 +65,24 @@ you will get for example "1 mese(i)", "5 mese(i)".
 "dtYears":   { "message": "$years$ yearWordPart1$plural$yearWordPart2", "placeholders": { "years": { "content": "$1" }, 
 ```
    -and so on...
+
+***
+ - I can see many times the word to translate, should I translate all occurrences ?
+
+-> No I have to translate the #### part (see the example below). 
+
+In the example below, the part #### will become the word for year in the target language, other stuffs have to keep untouched.
+
+```json
+  "dtYears": {
+    "message": "$years$ ####$plural$",
+    "placeholders": {
+      "years": {
+        "content": "$1"
+      },
+      "plural": {
+        "content": "$2"
+      }
+    }
+  },
+``` 
