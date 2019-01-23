@@ -8,7 +8,7 @@
 * 5.1 If you have cloned the folder (the recommended way) then do a pull request, and I merge it with Drop Feed code.
 * 5.2 If you have downloaded the Drop Feeds repository, then attach your new translated 'messages.json' in a new message in this issue (don't forget to mention your code language). Note: I prefer 5.1 way, but you are not comfortable with GIT don't hesitate to use the 5.2 way
 
-## Update translation a new version comes
+## Update translation when a new version comes
 When a new Drop Feeds version is created:
  - it come with the file `to-translate` at the root of the repository.
  - this file contains the list of new entries to translate, and/or the entries need to be updated.
