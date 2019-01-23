@@ -4,4 +4,4 @@
 
 [How to test Drop Feeds with a different language than you default language ?](https://github.com/dauphine-dev/drop-feeds/wiki/How-to-test-Drop-Feeds-with-a-different-language-than-you-default-language-%3F)
 
-[How to manage plural in translation](https://github.com/dauphine-dev/drop-feeds/wiki/How-to-manage-plural-in-translation)
+[How to manage plural in translation ?](https://github.com/dauphine-dev/drop-feeds/wiki/How-to-manage-plural-in-translation)
