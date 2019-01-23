@@ -16,3 +16,17 @@ When a new Drop Feeds version is created:
  - after few days the new version will be make public (available on Mozilla addons page), if the translation update come after that work the master branch
 
 But don't worries, if you haven't worked with right branch, I will pick up the file and put in the right branch, then don't hesitate to update translations :-)
+
+## Translate user scripts help
+User script helps are locate in (where xx is the language code) :  
+ _help/xx/userScripts_
+
+Translate files feedTransformerHelp.html, and virtualFeedHelp.html  
+
+They are html files, then don't modify tags and attributes and translate only the real text.  
+
+For example:  
+  `<img src="/themes/_templates/img/scripts-delete.png"> : delete the script</li>`  
+in French becomes:  
+  `<img src="/themes/_templates/img/scripts-delete.png"> : supprimer le script</li>`  
+Only the part _" : delete the script"_  has been translated.
