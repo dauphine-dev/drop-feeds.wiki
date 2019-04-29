@@ -6,4 +6,4 @@
 
 [Get Drop Feeds extension's UUID](https://github.com/dauphine-dev/drop-feeds/wiki/Get-Drop-Feeds-extension's-UUID)
 
-[Test Drop Feeds with a fresh profile](https://github.com/dauphine-dev/drop-feeds/wiki/Test-Drop-Feeds-with-a-fresh-profile)
+[Test Drop Feeds with a fresh Firefox profile](https://github.com/dauphine-dev/drop-feeds/wiki/Test-Drop-Feeds-with-a-fresh-profile)
