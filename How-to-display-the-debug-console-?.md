@@ -1,4 +1,4 @@
-1. Go on `about:debugging` page
+1. Go on `about:debugging#/runtime/this-firefox` page
 
 2. Activate "Enable add-on debugging"
 
